@@ -1,0 +1,54 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing:border-box;
+    font-family: "Inter", sans-serif;
+}
+body,html{
+    width:100%;
+    height:100%;
+}
+.hero{
+    height:100vh;
+    width:100%;
+    background-color: white;
+
+}
+.nav{
+    background-color: grey;
+    width: 70%;
+    display:flex;
+    padding:12px;
+    align-items: center;
+    border-radius: 10px;
+    justify-content:space-between;
+    position:fixed;
+    top:10px;
+    left:10px;
+    right:10px;
+    margin-left: 15%;
+}
+.navbuttons{
+    display: flex;
+    gap:20px;
+}
+.browzer{
+    padding:10px 15px;
+    border-radius: 4px;
+    border:0;
+    text-transform: capitalize;
+}
+.order{
+    background:black;
+    color:white;
+    padding: 10px 15px;
+    border-radius: 4px;
+    border:0;
+    text-transform: capitalize;
+
+}
+.text{
+    height:300px;
+    width:100%;
+    background:black;
+}
